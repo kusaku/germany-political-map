@@ -1,7 +1,7 @@
 {
   "Database": {
     "Author": "Dipl.-Jur. Philipp Guttmann",
-    "Last_Update": "2026-12-05T10:26:33+01:00",
+    "Last_Update": "2026-12-06T16:43:47+01:00",
     "License": {
       "Link": "https://opendatacommons.org/licenses/odbl/1-0/",
       "Name": "ODC Open Database License",
@@ -2927,28 +2927,6 @@
       "Surveyed_Persons": "2502",
       "Tasker_ID": "63"
     },
-    "4396": {
-      "Date": "2026-12-01",
-      "Institute_ID": "5",
-      "Method_ID": "3",
-      "Parliament_ID": "0",
-      "Results": {
-        "0": 6.5,
-        "1": 19.5,
-        "2": 14.5,
-        "3": 4.5,
-        "4": 14.5,
-        "5": 9.5,
-        "7": 28,
-        "23": 3
-      },
-      "Survey_Period": {
-        "Date_End": "2026-11-30",
-        "Date_Start": "2026-11-27"
-      },
-      "Surveyed_Persons": "2008",
-      "Tasker_ID": "4"
-    },
     "4397": {
       "Date": "2026-12-02",
       "Institute_ID": "1",
@@ -3057,6 +3035,28 @@
       },
       "Surveyed_Persons": "1000",
       "Tasker_ID": "80"
+    },
+    "4402": {
+      "Date": "2026-12-05",
+      "Institute_ID": "5",
+      "Method_ID": "4",
+      "Parliament_ID": "0",
+      "Results": {
+        "0": 5,
+        "1": 20,
+        "2": 15,
+        "3": 4,
+        "4": 15,
+        "5": 10,
+        "7": 28,
+        "23": 3
+      },
+      "Survey_Period": {
+        "Date_End": "2026-12-04",
+        "Date_Start": "2026-11-30"
+      },
+      "Surveyed_Persons": "1199",
+      "Tasker_ID": "3"
     }
   }
 }
