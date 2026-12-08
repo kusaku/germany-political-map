@@ -1,7 +1,7 @@
 {
   "Database": {
     "Author": "Dipl.-Jur. Philipp Guttmann",
-    "Last_Update": "2026-12-06T16:43:47+01:00",
+    "Last_Update": "2026-12-07T17:50:10+01:00",
     "License": {
       "Link": "https://opendatacommons.org/licenses/odbl/1-0/",
       "Name": "ODC Open Database License",
@@ -2235,28 +2235,6 @@
       "Surveyed_Persons": "1047",
       "Tasker_ID": "38"
     },
-    "4295": {
-      "Date": "2026-09-02",
-      "Institute_ID": "5",
-      "Method_ID": "3",
-      "Parliament_ID": "14",
-      "Results": {
-        "0": 4,
-        "2": 7,
-        "3": 3,
-        "4": 5,
-        "5": 12,
-        "7": 43,
-        "23": 4,
-        "101": 22
-      },
-      "Survey_Period": {
-        "Date_End": "2026-09-01",
-        "Date_Start": "2026-08-26"
-      },
-      "Surveyed_Persons": "1000",
-      "Tasker_ID": "123"
-    },
     "4300": {
       "Date": "2026-09-03",
       "Institute_ID": "6",
@@ -2602,29 +2580,6 @@
       },
       "Surveyed_Persons": "1011",
       "Tasker_ID": "12"
-    },
-    "4354": {
-      "Date": "2026-10-19",
-      "Institute_ID": "4",
-      "Method_ID": "4",
-      "Parliament_ID": "0",
-      "Results": {
-        "0": 7,
-        "1": 19,
-        "2": 12,
-        "3": 3,
-        "4": 15,
-        "5": 10,
-        "7": 30,
-        "8": 1,
-        "23": 3
-      },
-      "Survey_Period": {
-        "Date_End": "2026-10-19",
-        "Date_Start": "2026-10-14"
-      },
-      "Surveyed_Persons": "1012",
-      "Tasker_ID": "7"
     },
     "4358": {
       "Date": "2026-10-20",
@@ -3057,6 +3012,50 @@
       },
       "Surveyed_Persons": "1199",
       "Tasker_ID": "3"
+    },
+    "4403": {
+      "Date": "2026-12-07",
+      "Institute_ID": "5",
+      "Method_ID": "3",
+      "Parliament_ID": "14",
+      "Results": {
+        "0": 8,
+        "2": 9,
+        "4": 8,
+        "5": 10,
+        "7": 48,
+        "23": 4,
+        "101": 13
+      },
+      "Survey_Period": {
+        "Date_End": "2026-12-07",
+        "Date_Start": "2026-12-02"
+      },
+      "Surveyed_Persons": "1000",
+      "Tasker_ID": "123"
+    },
+    "4404": {
+      "Date": "2026-12-07",
+      "Institute_ID": "4",
+      "Method_ID": "4",
+      "Parliament_ID": "0",
+      "Results": {
+        "0": 6,
+        "1": 21,
+        "2": 13,
+        "3": 3,
+        "4": 16,
+        "5": 10,
+        "7": 28,
+        "8": 1,
+        "23": 2
+      },
+      "Survey_Period": {
+        "Date_End": "2026-12-07",
+        "Date_Start": "2026-12-02"
+      },
+      "Surveyed_Persons": "1016",
+      "Tasker_ID": "7"
     }
   }
 }
